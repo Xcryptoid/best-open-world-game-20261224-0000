@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saltmere Crossing — a courier's open vale</title>
+<meta name="description" content="Cross a coastal vale on foot and by pedal-cart, delivering parcels between lighthouse, windmill and harbour.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #8ec9d8; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Saltmere Crossing: an open-world delivery game. Move Wren with WASD, sprint with Shift, ride the pedal-cart with E, open the vale map with M."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
